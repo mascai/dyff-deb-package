@@ -1,0 +1,54 @@
+Source: dyff
+Section: utils
+Priority: optional
+Maintainer: Debian Go Packaging Team <team+pkg-go@tracker.debian.org>
+Uploaders: Your Name <your.email@example.com>
+Build-Depends: debhelper-compat (= 13),
+               dh-golang,
+               golang-any (>= 2:1.23~),
+               golang-github-gonvenience-bunt-dev,
+               golang-github-gonvenience-idem-dev,
+               golang-github-gonvenience-neat-dev,
+               golang-github-gonvenience-term-dev,
+               golang-github-gonvenience-text-dev,
+               golang-github-gonvenience-ytbx-dev,
+               golang-github-lucasb-eyer-go-colorful-dev,
+               golang-github-mitchellh-hashstructure-dev,
+               golang-github-onsi-ginkgo-v2-dev,
+               golang-github-onsi-gomega-dev,
+               golang-github-spf13-cobra-dev,
+               golang-github-sergi-go-diff-dev,
+               golang-github-texttheater-golang-levenshtein-dev,
+               golang-gopkg-in-yaml-v3-dev
+Standards-Version: 4.6.2
+Homepage: https://github.com/homeport/dyff
+Vcs-Browser: https://salsa.debian.org/go-team/packages/dyff
+Vcs-Git: https://salsa.debian.org/go-team/packages/dyff.git
+Rules-Requires-Root: no
+Testsuite: autopkgtest-pkg-go
+
+Package: dyff
+Architecture: any
+Depends: ${misc:Depends},
+         ${shlibs:Depends}
+Built-Using: ${misc:Built-Using}
+Description: A diff tool for YAML files, and sometimes JSON
+ δyƒƒ /ˈdʏf/ is a diff tool for YAML files, and sometimes JSON. It is
+ inspired by the way the old BOSH v1 deployment output reported changes
+ from one version to another by only showing the parts of a YAML file
+ that change.
+ .
+ Each difference is referenced by its location in the YAML document by
+ using either the Spruce dot-style syntax (some.path.in.the.file) or
+ go-patch path syntax (/some/name=path/in/the/id=file). The output report
+ aims to be as compact as possible to give a clear and simple overview
+ of the change.
+ .
+ Similar to the standard diff tool, it follows the principle of describing
+ the change by going from the "from" input file to the target "to" input
+ file. Input files can be local files (filesystem path), remote files
+ (URI), or the standard input stream (using -).
+ .
+ All orders of keys in hashes are preserved during processing and output
+ to the terminal, most notably in the sub-commands to convert YAML to
+ JSON and vice versa.

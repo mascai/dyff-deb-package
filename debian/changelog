@@ -1,0 +1,9 @@
+dyff (1.10.2-1) unstable; urgency=medium
+
+  * Initial Debian package for dyff
+  * Package version 1.10.2 from upstream
+  * A diff tool for YAML files, and sometimes JSON
+  * Built using Go 1.23+ and debhelper
+  * No patches applied, using upstream source as-is
+
+ -- Aleksei Moskalenko <alekmosk25@gmail.com>  Mon, 10 Oct 2025 12:00:00 +0000
